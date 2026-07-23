@@ -16,6 +16,7 @@ The design assumes a **50 MHz system clock** by default.
 
 ```text
 .
+├── README.md
 ├── LICENSE
 ├── display.vhd
 ├── button_debounce.vhd
